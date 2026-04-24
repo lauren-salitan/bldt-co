@@ -7,6 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <script defer src="/_vercel/insights/script.js"></script>
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -788,6 +789,12 @@
 
       .footer-inner { grid-template-columns: 1fr; gap: 40px; }
       .footer-bottom { flex-direction: column; align-items: flex-start; gap: 16px; }
+
+      /* Center footer on tablet and below */
+      footer { text-align: center; }
+      .footer-logo-mark { justify-content: center; }
+      .footer-col h4 { text-align: center; }
+      .footer-bottom { align-items: center; }
     }
 
     @media (max-width: 600px) {
@@ -1139,7 +1146,7 @@
 
   <!-- ─── BUILT BY ──────────────────────────────────────────────────────────── -->
   <div class="built-by">
-    <a href="https://GreenerFlows.com" target="_blank" rel="noopener noreferrer">Built by GreenerFlows</a>
+    <a href="https://GreenerFlows.com?source=harpco" target="_blank" rel="noopener noreferrer">Built by GreenerFlows</a>
   </div>
 
   <script>
