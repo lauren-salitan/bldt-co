@@ -160,8 +160,8 @@
       inset: 0;
       background: linear-gradient(
         to bottom,
-        rgba(20, 24, 29, 0.55) 0%,
-        rgba(20, 24, 29, 0.70) 50%,
+        rgba(20, 24, 29, 0.45) 0%,
+        rgba(20, 24, 29, 0.65) 80%,
         rgba(20, 24, 29, 0.85) 100%
       );
     }
@@ -206,6 +206,7 @@
 
     .btn-primary {
       display: inline-block;
+      width: fit-content;
       background: var(--amber);
       color: var(--white);
       font-size: 0.8rem;
@@ -213,7 +214,7 @@
       letter-spacing: 0.14em;
       text-transform: uppercase;
       text-decoration: none;
-      padding: 16px 36px;
+      padding: 14px 22px;
       border-radius: 2px;
       transition: background 0.2s, transform 0.15s;
     }
@@ -289,20 +290,29 @@
 
     .services-grid {
       display: grid;
-      grid-template-columns: repeat(5, 1fr);
-      gap: 1px;
-      background: var(--border);
-      border: 1px solid var(--border);
+      grid-template-columns: repeat(6, 1fr);
+      gap: 16px;
     }
+
+    .service-card:nth-child(1),
+    .service-card:nth-child(2) { grid-column: span 3; }
+
+    .service-card:nth-child(3),
+    .service-card:nth-child(4),
+    .service-card:nth-child(5) { grid-column: span 2; }
 
     .service-card {
       background: var(--white);
-      padding: 40px 32px;
-      transition: background 0.2s;
+      padding: 36px 28px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      transition: background 0.2s, box-shadow 0.2s, transform 0.2s;
     }
 
     .service-card:hover {
       background: var(--off-white);
+      box-shadow: 0 4px 24px rgba(0,0,0,0.07);
+      transform: translateY(-2px);
     }
 
     .service-name {
@@ -335,13 +345,13 @@
     }
 
     .projects-header {
-      display: flex;
-      align-items: flex-end;
-      justify-content: space-between;
       margin-bottom: 48px;
     }
 
-    .projects-header .section-title { margin-bottom: 0; }
+    .projects-footer {
+      margin-top: 36px;
+      text-align: center;
+    }
 
     .view-all {
       font-size: 0.75rem;
@@ -374,7 +384,7 @@
 
     .project-card img {
       width: 100%;
-      height: 420px;
+      height: 540px;
       object-fit: cover;
       object-position: center;
       display: block;
@@ -442,7 +452,7 @@
     .why-video {
       position: relative;
       width: 100%;
-      height: 200px;
+      height: 280px;
       overflow: hidden;
       flex-shrink: 0;
     }
@@ -759,10 +769,15 @@
 
     @media (max-width: 1100px) {
       .services-grid { grid-template-columns: repeat(3, 1fr); }
+      .service-card:nth-child(1),
+      .service-card:nth-child(2),
+      .service-card:nth-child(3),
+      .service-card:nth-child(4),
+      .service-card:nth-child(5) { grid-column: span 1; }
       .cred-inner { grid-template-columns: repeat(2, 1fr); }
       .why-grid { grid-template-columns: 1fr; gap: 20px; }
       .why-text { padding: 32px 36px; }
-      .why-video { height: 220px; }
+      .why-video { height: 260px; }
       .leadership-inner { grid-template-columns: 380px 1fr; gap: 56px; }
     }
 
@@ -824,10 +839,10 @@
       .services-grid { grid-template-columns: 1fr; }
       .service-card { padding: 28px 24px; }
 
-      .project-card img { height: 280px; }
+      .project-card img { height: 340px; }
 
       .why-text { padding: 24px 20px; }
-      .why-video { height: 180px; }
+      .why-video { height: 220px; }
 
       .leadership-photo img { height: 300px; }
 
@@ -973,11 +988,8 @@
   <!-- ─── PROJECTS ─────────────────────────────────────────────────────────── -->
   <section class="projects" id="projects">
     <div class="projects-header">
-      <div>
-        <p class="section-label">Recent Work</p>
-        <h2 class="section-title">Featured Projects</h2>
-      </div>
-      <a href="#" class="view-all">View All Projects &rarr;</a>
+      <p class="section-label">Recent Work</p>
+      <h2 class="section-title">Featured Projects</h2>
     </div>
     <div class="projects-grid">
       <div class="project-card">
@@ -1004,6 +1016,9 @@
           <div class="project-desc">Townhome community — ground-up construction</div>
         </div>
       </div>
+    </div>
+    <div class="projects-footer">
+      <a href="#" class="view-all">View All Projects &rarr;</a>
     </div>
   </section>
 
