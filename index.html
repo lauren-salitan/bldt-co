@@ -3,7 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Harpco Construction and Development Services</title>
+  <title>BLDT Co | Austin &amp; Brenham, TX General Contractor</title>
+  <meta name="description" content="BLDT Co is a family-owned general contracting firm serving Austin and Brenham, Texas, specializing in custom builds, remodels, repairs, and recreation builds for residential and commercial clients." />
+  <link rel="icon" type="image/png" href="assets/images/favicon.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32.png" />
+  <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
@@ -12,18 +16,18 @@
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
     :root {
-      --dark:       #1a1e23;
-      --dark-mid:   #252b32;
-      --charcoal:   #2e3540;
-      --slate:      #3d4754;
+      --dark:       #0a1a30;
+      --dark-mid:   #0f2440;
+      --charcoal:   #142c4d;
+      --slate:      #1d3a5e;
       --mid:        #6b7585;
       --light-mid:  #9aa3b0;
       --border:     #dde2e8;
-      --off-white:  #f5f1ea;
+      --off-white:  #f4f6f8;
       --white:      #ffffff;
-      --amber:      #b8924a;
-      --amber-light:#c9a862;
-      --amber-dark: #9a7838;
+      --green:      #1fae4a;
+      --green-light:#29c95e;
+      --green-dark: #157a38;
       --font-sans:  'Inter', 'DM Sans', system-ui, sans-serif;
     }
 
@@ -47,7 +51,7 @@
       justify-content: space-between;
       padding: 0 48px;
       height: 72px;
-      background: rgba(26, 30, 35, 0.96);
+      background: rgba(10, 26, 48, 0.96);
       backdrop-filter: blur(12px);
       border-bottom: 1px solid rgba(255,255,255,0.06);
       transition: background 0.3s;
@@ -56,55 +60,27 @@
     .nav-logo {
       display: flex;
       align-items: center;
-      gap: 10px;
       text-decoration: none;
     }
 
-    .nav-logo-wordmark {
-      display: flex;
-      flex-direction: column;
-      line-height: 1;
-    }
-
-    .nav-logo-name {
-      font-size: 1.2rem;
-      font-weight: 900;
-      letter-spacing: 0.06em;
-      color: var(--white);
-    }
-
-    .nav-logo-tagline {
-      font-size: 0.48rem;
-      font-weight: 400;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      color: rgba(245,241,234,0.5);
-      margin-top: 2px;
+    .nav-logo-img {
+      height: 34px;
+      width: auto;
+      display: block;
+      border-radius: 3px;
     }
 
     .footer-logo-mark {
       display: flex;
       align-items: center;
-      gap: 10px;
       margin-bottom: 14px;
     }
 
-    .footer-logo-wordmark { line-height: 1; }
-
-    .footer-logo-name {
-      font-size: 1.05rem;
-      font-weight: 900;
-      letter-spacing: 0.06em;
-      color: var(--white);
-    }
-
-    .footer-logo-sub {
-      font-size: 0.45rem;
-      font-weight: 400;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      color: rgba(245,241,234,0.4);
-      margin-top: 3px;
+    .footer-logo-img {
+      height: 30px;
+      width: auto;
+      display: block;
+      border-radius: 3px;
     }
 
     .nav-links {
@@ -119,7 +95,7 @@
       font-weight: 500;
       letter-spacing: 0.1em;
       text-transform: uppercase;
-      color: rgba(245,241,234,0.7);
+      color: rgba(244,246,248,0.7);
       text-decoration: none;
       transition: color 0.2s;
     }
@@ -127,7 +103,7 @@
     .nav-links a:hover { color: var(--off-white); }
 
     .nav-cta {
-      background: var(--amber);
+      background: var(--green);
       color: var(--white) !important;
       padding: 10px 22px !important;
       border-radius: 2px;
@@ -136,7 +112,7 @@
       transition: background 0.2s !important;
     }
 
-    .nav-cta:hover { background: var(--amber-light) !important; color: var(--white) !important; }
+    .nav-cta:hover { background: var(--green-light) !important; color: var(--white) !important; }
 
     /* ─── HERO ────────────────────────────────────────────────────────────── */
     .hero {
@@ -146,13 +122,14 @@
       overflow: hidden;
     }
 
-    .hero video {
+    .hero .bg-media {
       position: absolute;
       inset: 0;
       width: 100%;
       height: 100%;
       object-fit: cover;
-      object-position: center;
+      /* biased down: source clip is portrait with a caption burned into the top */
+      object-position: center 85%;
     }
 
     .hero-overlay {
@@ -160,9 +137,9 @@
       inset: 0;
       background: linear-gradient(
         to bottom,
-        rgba(20, 24, 29, 0.45) 0%,
-        rgba(20, 24, 29, 0.65) 80%,
-        rgba(20, 24, 29, 0.85) 100%
+        rgba(6, 16, 30, 0.45) 0%,
+        rgba(6, 16, 30, 0.65) 80%,
+        rgba(6, 16, 30, 0.85) 100%
       );
     }
 
@@ -182,7 +159,7 @@
       font-weight: 600;
       letter-spacing: 0.2em;
       text-transform: uppercase;
-      color: var(--amber);
+      color: var(--green);
       margin-bottom: 20px;
     }
 
@@ -198,7 +175,7 @@
     .hero-sub {
       font-size: 1.1rem;
       font-weight: 400;
-      color: rgba(245,241,234,0.78);
+      color: rgba(244,246,248,0.78);
       max-width: 540px;
       line-height: 1.65;
       margin-bottom: 40px;
@@ -207,7 +184,7 @@
     .btn-primary {
       display: inline-block;
       width: fit-content;
-      background: var(--amber);
+      background: var(--green);
       color: var(--white);
       font-size: 0.8rem;
       font-weight: 700;
@@ -220,7 +197,7 @@
     }
 
     .btn-primary:hover {
-      background: var(--amber-light);
+      background: var(--green-light);
       transform: translateY(-1px);
     }
 
@@ -244,16 +221,16 @@
     }
 
     .cred-number {
-      font-size: 3rem;
+      font-size: 2rem;
       font-weight: 800;
-      letter-spacing: -0.03em;
+      letter-spacing: -0.02em;
       color: var(--white);
       line-height: 1;
       margin-bottom: 8px;
     }
 
     .cred-number span {
-      color: var(--amber);
+      color: var(--green);
     }
 
     .cred-label {
@@ -275,7 +252,7 @@
       font-weight: 600;
       letter-spacing: 0.22em;
       text-transform: uppercase;
-      color: var(--amber);
+      color: var(--green);
       margin-bottom: 16px;
     }
 
@@ -320,7 +297,7 @@
       font-weight: 700;
       letter-spacing: 0.14em;
       text-transform: uppercase;
-      color: var(--amber);
+      color: var(--green);
       margin-bottom: 14px;
     }
 
@@ -358,16 +335,16 @@
       font-weight: 600;
       letter-spacing: 0.12em;
       text-transform: uppercase;
-      color: var(--amber);
+      color: var(--green);
       text-decoration: none;
-      border-bottom: 1px solid var(--amber);
+      border-bottom: 1px solid var(--green);
       padding-bottom: 2px;
       transition: color 0.2s, border-color 0.2s;
     }
 
     .view-all:hover {
-      color: var(--amber-dark);
-      border-color: var(--amber-dark);
+      color: var(--green-dark);
+      border-color: var(--green-dark);
     }
 
     .projects-grid {
@@ -382,7 +359,8 @@
       background: var(--dark-mid);
     }
 
-    .project-card img {
+    .project-card img,
+    .project-card video {
       width: 100%;
       height: 540px;
       object-fit: cover;
@@ -392,7 +370,8 @@
       filter: brightness(0.85);
     }
 
-    .project-card:hover img {
+    .project-card:hover img,
+    .project-card:hover video {
       transform: scale(1.03);
       filter: brightness(0.7);
     }
@@ -409,7 +388,7 @@
       font-weight: 600;
       letter-spacing: 0.18em;
       text-transform: uppercase;
-      color: var(--amber);
+      color: var(--green);
       margin-bottom: 6px;
     }
 
@@ -423,16 +402,16 @@
 
     .project-desc {
       font-size: 0.8rem;
-      color: rgba(245,241,234,0.65);
+      color: rgba(244,246,248,0.65);
     }
 
-    /* ─── WHY HARPCO ──────────────────────────────────────────────────────── */
+    /* ─── WHY BLDT ────────────────────────────────────────────────────────── */
     .why {
       background: var(--dark);
       padding: 100px 80px;
     }
 
-    .why .section-label { color: var(--amber); }
+    .why .section-label { color: var(--green); }
 
     .why .section-title { color: var(--white); }
 
@@ -449,20 +428,8 @@
       background: rgba(255,255,255,0.03);
     }
 
-    .why-video {
-      position: relative;
-      width: 100%;
-      height: 280px;
-      overflow: hidden;
-      flex-shrink: 0;
-    }
-
-    .why-video video {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-      filter: brightness(0.75) saturate(0.9);
+    .why-item-text-only {
+      border-top: 3px solid var(--green);
     }
 
     .why-text {
@@ -470,11 +437,15 @@
       flex: 1;
     }
 
+    .why-item-text-only .why-text {
+      padding: 40px 40px 44px;
+    }
+
     .why-number {
       font-size: 0.68rem;
       font-weight: 700;
       letter-spacing: 0.2em;
-      color: var(--amber);
+      color: var(--green);
       margin-bottom: 20px;
     }
 
@@ -488,7 +459,7 @@
 
     .why-desc {
       font-size: 0.9rem;
-      color: rgba(245,241,234,0.55);
+      color: rgba(244,246,248,0.55);
       line-height: 1.75;
     }
 
@@ -525,7 +496,7 @@
       left: -16px;
       width: 120px;
       height: 120px;
-      border: 2px solid var(--amber);
+      border: 2px solid var(--green);
       z-index: -1;
     }
 
@@ -542,7 +513,7 @@
       font-weight: 600;
       letter-spacing: 0.14em;
       text-transform: uppercase;
-      color: var(--amber);
+      color: var(--green);
       margin-bottom: 28px;
     }
 
@@ -555,7 +526,7 @@
     .leadership-divider {
       width: 40px;
       height: 2px;
-      background: var(--amber);
+      background: var(--green);
       margin: 28px 0;
     }
 
@@ -576,7 +547,7 @@
 
     .cta-banner p {
       font-size: 1rem;
-      color: rgba(245,241,234,0.6);
+      color: rgba(244,246,248,0.6);
       margin-bottom: 40px;
       max-width: 500px;
       margin-left: auto;
@@ -600,7 +571,7 @@
 
     .footer-tagline {
       font-size: 0.8rem;
-      color: rgba(245,241,234,0.35);
+      color: rgba(244,246,248,0.35);
       line-height: 1.65;
     }
 
@@ -609,7 +580,7 @@
       font-weight: 700;
       letter-spacing: 0.18em;
       text-transform: uppercase;
-      color: rgba(245,241,234,0.4);
+      color: rgba(244,246,248,0.4);
       margin-bottom: 20px;
     }
 
@@ -623,7 +594,7 @@
 
     .footer-col ul li a {
       font-size: 0.85rem;
-      color: rgba(245,241,234,0.55);
+      color: rgba(244,246,248,0.55);
       text-decoration: none;
       transition: color 0.2s;
     }
@@ -641,7 +612,7 @@
 
     .footer-copy {
       font-size: 0.75rem;
-      color: rgba(245,241,234,0.28);
+      color: rgba(244,246,248,0.28);
     }
 
     .footer-social {
@@ -658,20 +629,20 @@
       height: 36px;
       border: 1px solid rgba(255,255,255,0.12);
       border-radius: 50%;
-      color: rgba(245,241,234,0.5);
+      color: rgba(244,246,248,0.5);
       text-decoration: none;
       font-size: 0.8rem;
       transition: border-color 0.2s, color 0.2s;
     }
 
     .footer-social a:hover {
-      border-color: var(--amber);
-      color: var(--amber);
+      border-color: var(--green);
+      color: var(--green);
     }
 
     .built-by {
       background-color: var(--dark);
-      border-top: 1px solid rgba(245,241,234,0.06);
+      border-top: 1px solid rgba(244,246,248,0.06);
       padding: 10px 0;
       text-align: center;
     }
@@ -682,13 +653,13 @@
       font-weight: 500;
       letter-spacing: 0.12em;
       text-transform: uppercase;
-      color: rgba(245,241,234,0.3);
+      color: rgba(244,246,248,0.3);
       text-decoration: none;
       transition: color 0.2s ease;
     }
 
     .built-by a:hover {
-      color: rgba(245,241,234,0.6);
+      color: rgba(244,246,248,0.6);
     }
 
     /* ─── HAMBURGER + MOBILE NAV ─────────────────────────────────────────── */
@@ -721,7 +692,7 @@
       display: none;
       position: fixed;
       top: 72px; left: 0; right: 0; bottom: 0;
-      background: rgba(22, 26, 31, 0.99);
+      background: rgba(8, 20, 38, 0.99);
       z-index: 98;
       flex-direction: column;
       padding: 16px 0 40px;
@@ -734,7 +705,7 @@
       font-size: 1.25rem;
       font-weight: 700;
       letter-spacing: 0.02em;
-      color: rgba(245,241,234,0.75);
+      color: rgba(244,246,248,0.75);
       text-decoration: none;
       padding: 18px 28px;
       border-bottom: 1px solid rgba(255,255,255,0.05);
@@ -748,7 +719,7 @@
 
     .mobile-nav .mobile-cta {
       margin: 28px 28px 0;
-      background: var(--amber);
+      background: var(--green);
       color: var(--white) !important;
       text-align: center;
       padding: 16px;
@@ -760,7 +731,7 @@
       text-transform: uppercase;
     }
 
-    .mobile-nav .mobile-cta:hover { background: var(--amber-light) !important; }
+    .mobile-nav .mobile-cta:hover { background: var(--green-light) !important; }
 
     /* ─── RESPONSIVE ──────────────────────────────────────────────────────── */
     @media (max-width: 1200px) {
@@ -777,7 +748,6 @@
       .cred-inner { grid-template-columns: repeat(2, 1fr); }
       .why-grid { grid-template-columns: 1fr; gap: 20px; }
       .why-text { padding: 32px 36px; }
-      .why-video { height: 260px; }
       .leadership-inner { grid-template-columns: 380px 1fr; gap: 56px; }
     }
 
@@ -786,7 +756,8 @@
       .nav-links { display: none; }
       .nav-hamburger { display: flex; }
 
-      .hero { min-height: 620px; }
+      .hero { height: 560px; min-height: 0; }
+      .hero .bg-media { object-position: center 100%; }
       .hero-content { padding: 0 32px 72px; }
       .hero h1 { font-size: clamp(2.2rem, 7vw, 3rem); }
 
@@ -816,7 +787,7 @@
       nav { padding: 0 20px; height: 64px; }
       .mobile-nav { top: 64px; }
 
-      .hero { min-height: 560px; }
+      .hero { height: 480px; min-height: 0; }
       .hero-content { padding: 0 20px 52px; }
       .hero h1 { font-size: 2rem; letter-spacing: -0.015em; }
       .hero-sub { font-size: 0.92rem; margin-bottom: 32px; }
@@ -830,7 +801,7 @@
         padding: 28px 24px;
         border-left: 1px solid rgba(255,255,255,0.07);
       }
-      .cred-number { font-size: 2.2rem; }
+      .cred-number { font-size: 1.6rem; }
 
       .services, .projects, .why, .leadership, .cta-banner { padding: 56px 20px; }
       footer { padding: 40px 20px 0; }
@@ -839,10 +810,9 @@
       .services-grid { grid-template-columns: 1fr; }
       .service-card { padding: 28px 24px; }
 
-      .project-card img { height: 340px; }
+      .project-card img, .project-card video { height: 340px; }
 
       .why-text { padding: 24px 20px; }
-      .why-video { height: 220px; }
 
       .leadership-photo img { height: 300px; }
 
@@ -852,8 +822,6 @@
 
       .footer-bottom { padding: 20px 0; }
       .footer-copy { font-size: 0.7rem; }
-
-      .nav-logo-tagline { display: none; }
     }
 
     @media (max-width: 400px) {
@@ -868,30 +836,7 @@
   <!-- ─── NAV ─────────────────────────────────────────────────────────────── -->
   <nav>
     <a href="#" class="nav-logo">
-      <!-- Dot-grid icon recreated as inline SVG: 4 rows, staircase left edge, brand green -->
-      <svg viewBox="-6 -6 78 58" width="46" height="31" aria-hidden="true">
-        <circle cx="28" cy="0"  r="5.5" fill="#6ab04c"/>
-        <circle cx="42" cy="0"  r="5.5" fill="#6ab04c"/>
-        <circle cx="56" cy="0"  r="5.5" fill="#6ab04c"/>
-        <circle cx="14" cy="14" r="5.5" fill="#6ab04c"/>
-        <circle cx="28" cy="14" r="5.5" fill="#6ab04c"/>
-        <circle cx="42" cy="14" r="5.5" fill="#6ab04c"/>
-        <circle cx="56" cy="14" r="5.5" fill="#6ab04c"/>
-        <circle cx="0"  cy="28" r="5.5" fill="#6ab04c"/>
-        <circle cx="14" cy="28" r="5.5" fill="#6ab04c"/>
-        <circle cx="28" cy="28" r="5.5" fill="#6ab04c"/>
-        <circle cx="42" cy="28" r="5.5" fill="#6ab04c"/>
-        <circle cx="56" cy="28" r="5.5" fill="#6ab04c"/>
-        <circle cx="0"  cy="42" r="5.5" fill="#6ab04c"/>
-        <circle cx="14" cy="42" r="5.5" fill="#6ab04c"/>
-        <circle cx="28" cy="42" r="5.5" fill="#6ab04c"/>
-        <circle cx="42" cy="42" r="5.5" fill="#6ab04c"/>
-        <circle cx="56" cy="42" r="5.5" fill="#6ab04c"/>
-      </svg>
-      <div class="nav-logo-wordmark">
-        <div class="nav-logo-name">HARPCO</div>
-        <div class="nav-logo-tagline">Construction and Development Services</div>
-      </div>
+      <img src="assets/images/bldt-logo-lockup.png" alt="BLDT Co Contracting" class="nav-logo-img" />
     </a>
     <ul class="nav-links">
       <li><a href="#services">Services</a></li>
@@ -918,14 +863,14 @@
 
   <!-- ─── HERO ─────────────────────────────────────────────────────────────── -->
   <section class="hero">
-    <video autoplay muted loop playsinline>
-      <source src="https://video.wixstatic.com/video/1b06af_f38562aa1fff41e1a83970b4559de69b/1080p/mp4/file.mp4" type="video/mp4" />
+    <video autoplay muted loop playsinline class="bg-media">
+      <source src="assets/video/brandominium.mp4" type="video/mp4" />
     </video>
     <div class="hero-overlay"></div>
     <div class="hero-content">
-      <p class="hero-eyebrow">California &amp; Western US &nbsp;·&nbsp; Multi-Family &amp; Commercial</p>
-      <h1>Built on 30 Years<br />of Experience.</h1>
-      <p class="hero-sub">Harpco Construction delivers multifamily and commercial projects on time and under budget — from preconstruction through closeout.</p>
+      <p class="hero-eyebrow">Austin &amp; Brenham, TX &nbsp;·&nbsp; Residential, Commercial &amp; Recreation</p>
+      <h1>Family-Owned.<br />Built to Last.</h1>
+      <p class="hero-sub">BLDT Co delivers high-quality custom builds, remodels, and repairs across Central Texas — with the professionalism and communication a family-run crew is known for.</p>
       <a href="#contact" class="btn-primary">Start a Project</a>
     </div>
   </section>
@@ -934,20 +879,20 @@
   <section class="cred-bar">
     <div class="cred-inner">
       <div class="cred-item">
-        <div class="cred-number">30<span>+</span></div>
-        <div class="cred-label">Years in Business</div>
+        <div class="cred-number">Family</div>
+        <div class="cred-label">Owned &amp; Operated</div>
       </div>
       <div class="cred-item">
-        <div class="cred-number">82</div>
-        <div class="cred-label">Years Combined Team Experience</div>
+        <div class="cred-number">Central TX</div>
+        <div class="cred-label">Austin &amp; Brenham Based</div>
       </div>
       <div class="cred-item">
-        <div class="cred-number">32</div>
-        <div class="cred-label">Projects Completed</div>
+        <div class="cred-number">Full Range</div>
+        <div class="cred-label">Residential, Commercial &amp; Rec</div>
       </div>
       <div class="cred-item">
-        <div class="cred-number">154</div>
-        <div class="cred-label">Trades Employed</div>
+        <div class="cred-number">Custom</div>
+        <div class="cred-label">Builds &amp; Remodels</div>
       </div>
     </div>
   </section>
@@ -955,37 +900,38 @@
   <!-- ─── SERVICES ─────────────────────────────────────────────────────────── -->
   <section class="services" id="services">
     <p class="section-label">What We Do</p>
-    <h2 class="section-title">Full-Spectrum Construction Services</h2>
+    <h2 class="section-title">Full-Spectrum Contracting Services</h2>
     <div class="services-grid">
       <div class="service-card">
         <div class="service-name">01</div>
-        <div class="service-title">Preconstruction</div>
-        <p class="service-desc">Building a great foundation before we step on site. Forward-thinking planning and thorough coordination are the keystone to successful projects.</p>
+        <div class="service-title">Custom Builds</div>
+        <p class="service-desc">From the ground up, we bring your vision to life with careful planning and hands-on craftsmanship at every stage of the build.</p>
       </div>
       <div class="service-card">
         <div class="service-name">02</div>
-        <div class="service-title">Construction</div>
-        <p class="service-desc">Our goal is simple: complete every project on schedule and under budget. We manage complexity so our clients don't have to.</p>
+        <div class="service-title">Remodels &amp; Repairs</div>
+        <p class="service-desc">Kitchens, bathrooms, additions, and whole-home renovations, plus the quick fixes and maintenance that keep small issues from becoming big ones.</p>
       </div>
       <div class="service-card">
         <div class="service-name">03</div>
-        <div class="service-title">Value Engineering</div>
-        <p class="service-desc">We utilize our expertise and wide range of knowledge to continuously look for ways to reduce costs while keeping the integrity of each project.</p>
+        <div class="service-title">Recreation</div>
+        <p class="service-desc">Skateparks, ramps, and custom recreation builds — we bring the same craftsmanship to the fun stuff.</p>
       </div>
       <div class="service-card">
         <div class="service-name">04</div>
-        <div class="service-title">Sustainability</div>
-        <p class="service-desc">Sustainability is second nature to our team. We actively seek ways to build with recycled and green materials to reduce environmental impact.</p>
+        <div class="service-title">Residential Projects</div>
+        <p class="service-desc">We treat every home like our own, prioritizing quality workmanship and clear communication from start to finish.</p>
       </div>
       <div class="service-card">
         <div class="service-name">05</div>
-        <div class="service-title">Safety</div>
-        <p class="service-desc">Every team member believes that safe work sites save lives and enable high productivity. Safety is embedded in everything we do.</p>
+        <div class="service-title">Commercial Projects</div>
+        <p class="service-desc">Straightforward project management and dependable trades keep your business running with minimal disruption.</p>
       </div>
     </div>
   </section>
 
   <!-- ─── PROJECTS ─────────────────────────────────────────────────────────── -->
+  <!-- TODO: swap in more BLDT Co project photos as they come in; fill real names/descriptions where noted -->
   <section class="projects" id="projects">
     <div class="projects-header">
       <p class="section-label">Recent Work</p>
@@ -993,27 +939,29 @@
     </div>
     <div class="projects-grid">
       <div class="project-card">
-        <img src="https://static.wixstatic.com/media/1b06af_c96ca037129e48ea94f42736e36c1a54~mv2.png/v1/fill/w_622,h_936,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/1b06af_c96ca037129e48ea94f42736e36c1a54~mv2.png" alt="Rexford House" />
+        <img src="assets/images/deck.jpeg" alt="Barndominium deck with dining and lounge areas" />
         <div class="project-info">
-          <div class="project-type">Multifamily · Los Angeles, CA</div>
-          <div class="project-name">Rexford House</div>
-          <div class="project-desc">29-unit multifamily with subterranean parking garage</div>
+          <div class="project-type">Custom Build · Brenham, TX</div>
+          <div class="project-name">Barndominium Deck</div>
+          <div class="project-desc">Multi-level deck with built-in seating, dining, and lounge space</div>
         </div>
       </div>
       <div class="project-card">
-        <img src="https://static.wixstatic.com/media/1b06af_01c55dd79f9042bea159d97fb4e007f4~mv2.png/v1/fill/w_533,h_813,al_c,q_90,enc_avif,quality_auto/1b06af_01c55dd79f9042bea159d97fb4e007f4~mv2.png" alt="Elizabeth OZ" />
+        <img src="assets/images/deck3.jpeg" alt="Barndominium deck at dusk" />
         <div class="project-info">
-          <div class="project-type">Multifamily · California</div>
-          <div class="project-name">Elizabeth OZ</div>
-          <div class="project-desc">48-unit podium apartment community</div>
+          <div class="project-type">Custom Build · Brenham, TX</div>
+          <div class="project-name">Barndominium Deck</div>
+          <div class="project-desc">Ground-up deck build finished with custom bench seating</div>
         </div>
       </div>
       <div class="project-card">
-        <img src="https://static.wixstatic.com/media/1b06af_214beec7b3924025b675cb4649a1b221~mv2.jpg/v1/fill/w_335,h_511,al_c,lg_1,q_80,enc_avif,quality_auto/1b06af_214beec7b3924025b675cb4649a1b221~mv2.jpg" alt="Elizabeth Six" />
+        <video autoplay muted loop playsinline>
+          <source src="assets/video/skating.mp4" type="video/mp4" />
+        </video>
         <div class="project-info">
-          <div class="project-type">Residential · California</div>
-          <div class="project-name">Elizabeth Six</div>
-          <div class="project-desc">Townhome community — ground-up construction</div>
+          <div class="project-type">Recreation · Central Texas</div>
+          <div class="project-name">Backyard Skate Build</div>
+          <div class="project-desc">Custom recreation build for skating</div>
         </div>
       </div>
     </div>
@@ -1022,73 +970,59 @@
     </div>
   </section>
 
-  <!-- ─── WHY HARPCO ───────────────────────────────────────────────────────── -->
+  <!-- ─── WHY BLDT ─────────────────────────────────────────────────────────── -->
   <section class="why" id="about">
-    <p class="section-label">Why Harpco</p>
+    <p class="section-label">Why BLDT Co</p>
     <h2 class="section-title" style="margin-bottom: 64px;">What Sets Us Apart</h2>
     <div class="why-grid">
-      <div class="why-item">
-        <div class="why-video">
-          <video autoplay muted loop playsinline>
-            <source src="https://video.wixstatic.com/video/11062b_4f14b356c1df4854968cf1cc94ca98c5/1080p/mp4/file.mp4" type="video/mp4" />
-          </video>
-        </div>
+      <div class="why-item why-item-text-only">
         <div class="why-text">
           <div class="why-number">01</div>
-          <div class="why-title">Owner's Perspective</div>
-          <p class="why-desc">We place ourselves in the owner's seat on every project. That means our clients' time and capital are treated with the same seriousness we would expect for our own investments.</p>
+          <div class="why-title">Family-Owned &amp; Operated</div>
+          <p class="why-desc">BLDT Co is a family business, and it shows — every project gets the same care and attention we'd want for our own home.</p>
         </div>
       </div>
-      <div class="why-item">
-        <div class="why-video">
-          <video autoplay muted loop playsinline>
-            <source src="https://video.wixstatic.com/video/1b06af_7df0058bcf804539939263dd97dca367/720p/mp4/file.mp4" type="video/mp4" />
-          </video>
-        </div>
+      <div class="why-item why-item-text-only">
         <div class="why-text">
           <div class="why-number">02</div>
-          <div class="why-title">Local Market Knowledge</div>
-          <p class="why-desc">Deep subcontractor relationships built over three decades give us superior access and pricing in California and across the Western US — a competitive advantage that shows up in every bid.</p>
+          <div class="why-title">Rooted in Central Texas</div>
+          <p class="why-desc">Based between Austin and Brenham, we know the area, the trades, and the materials that hold up best around here.</p>
         </div>
       </div>
-      <div class="why-item">
-        <div class="why-video">
-          <video autoplay muted loop playsinline>
-            <source src="https://video.wixstatic.com/video/1b06af_787bee433aa64333a78dc8d19deed827/1080p/mp4/file.mp4" type="video/mp4" />
-          </video>
-        </div>
+      <div class="why-item why-item-text-only">
         <div class="why-text">
           <div class="why-number">03</div>
-          <div class="why-title">On Time, Under Budget</div>
-          <p class="why-desc">Rigorous preconstruction planning, proactive scheduling, and real-time cost tracking allow us to deliver what we promise — without surprises at closeout.</p>
+          <div class="why-title">Communication You Can Count On</div>
+          <p class="why-desc">Clients consistently point to our quickness, professionalism, and clear communication — and we back it with transparent, competitive pricing.</p>
         </div>
       </div>
     </div>
   </section>
 
   <!-- ─── LEADERSHIP ───────────────────────────────────────────────────────── -->
+  <!-- TODO: swap in a photo of Miki, or all three together, if/when available -->
   <section class="leadership" id="leadership">
     <div class="leadership-inner">
       <div class="leadership-photo">
-        <img src="https://static.wixstatic.com/media/1b06af_78f7b3f0dfa948108b043afda76a03a5~mv2.jpg/v1/crop/x_354,y_0,w_4005,h_4480/fill/w_1042,h_1164,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Sean%20Harper.jpg" alt="Sean Harper, President & CEO" />
+        <img src="assets/images/mike-and-zach.jpeg" alt="Mike and Zach Kelly of BLDT Co on a jobsite" />
       </div>
       <div class="leadership-text">
-        <p class="section-label">Executive Leadership</p>
-        <div class="leadership-name">Sean Harper</div>
-        <div class="leadership-title">President &amp; CEO</div>
+        <p class="section-label">Ownership</p>
+        <div class="leadership-name">Mike, Miki &amp; Zach Kelly</div>
+        <div class="leadership-title">Owners, BLDT Co</div>
         <div class="leadership-divider"></div>
-        <p class="leadership-bio">As President and CEO of Harpco Construction, Sean Harper's integrous business philosophy is the firm's driving force. He holds himself and every team member to the highest standard of professionalism, leadership, and dedication.</p>
+        <p class="leadership-bio">BLDT Co is a true family operation — father Mike, mother Miki, and son Zach built the company as a family-owned and operated general contracting firm rooted in Central Texas, taking on everything from custom builds and remodels to repairs, recreation, and commercial work.</p>
         <br />
-        <p class="leadership-bio">With 30+ years of experience in California's multifamily construction market, Sean's track record is defined by the efficiencies he brings to each project — optimizing clients' time and capital at every stage.</p>
+        <p class="leadership-bio">They hold every project to the same standard: quality workmanship, honest pricing, and the kind of communication that keeps clients coming back.</p>
       </div>
     </div>
   </section>
 
   <!-- ─── CTA BANNER ───────────────────────────────────────────────────────── -->
   <section class="cta-banner" id="contact">
-    <h2>Ready to break ground?</h2>
-    <p>Tell us about your project and we'll put our 30 years of experience to work for you.</p>
-    <a href="mailto:info@harpcoconstruction.com" class="btn-primary">Start a Project</a>
+    <h2>Ready to start your project?</h2>
+    <p>Tell us about your job and the BLDT Co team will get back to you fast.</p>
+    <a href="mailto:zach@bldtco.com" class="btn-primary">Start a Project</a>
   </section>
 
   <!-- ─── FOOTER ───────────────────────────────────────────────────────────── -->
@@ -1096,31 +1030,9 @@
     <div class="footer-inner">
       <div class="footer-logo">
         <div class="footer-logo-mark">
-          <svg viewBox="-6 -6 78 58" width="36" height="25" aria-hidden="true">
-            <circle cx="28" cy="0"  r="5.5" fill="#6ab04c"/>
-            <circle cx="42" cy="0"  r="5.5" fill="#6ab04c"/>
-            <circle cx="56" cy="0"  r="5.5" fill="#6ab04c"/>
-            <circle cx="14" cy="14" r="5.5" fill="#6ab04c"/>
-            <circle cx="28" cy="14" r="5.5" fill="#6ab04c"/>
-            <circle cx="42" cy="14" r="5.5" fill="#6ab04c"/>
-            <circle cx="56" cy="14" r="5.5" fill="#6ab04c"/>
-            <circle cx="0"  cy="28" r="5.5" fill="#6ab04c"/>
-            <circle cx="14" cy="28" r="5.5" fill="#6ab04c"/>
-            <circle cx="28" cy="28" r="5.5" fill="#6ab04c"/>
-            <circle cx="42" cy="28" r="5.5" fill="#6ab04c"/>
-            <circle cx="56" cy="28" r="5.5" fill="#6ab04c"/>
-            <circle cx="0"  cy="42" r="5.5" fill="#6ab04c"/>
-            <circle cx="14" cy="42" r="5.5" fill="#6ab04c"/>
-            <circle cx="28" cy="42" r="5.5" fill="#6ab04c"/>
-            <circle cx="42" cy="42" r="5.5" fill="#6ab04c"/>
-            <circle cx="56" cy="42" r="5.5" fill="#6ab04c"/>
-          </svg>
-          <div class="footer-logo-wordmark">
-            <div class="footer-logo-name">HARPCO</div>
-            <div class="footer-logo-sub">Construction and Development Services</div>
-          </div>
+          <img src="assets/images/bldt-logo-lockup.png" alt="BLDT Co Contracting" class="footer-logo-img" />
         </div>
-        <p class="footer-tagline">Orange County, CA &nbsp;·&nbsp; 844-HARPCO1<br />info@harpcoconstruction.com</p>
+        <p class="footer-tagline">Austin &amp; Brenham, TX<br />(512) 629-9290 &nbsp;·&nbsp; zach@bldtco.com</p>
       </div>
       <div class="footer-col">
         <h4>Company</h4>
@@ -1135,24 +1047,23 @@
       <div class="footer-col">
         <h4>Work With Us</h4>
         <ul>
-          <li><a href="#careers" id="careers">Careers</a></li>
           <li><a href="#subcontractors" id="subcontractors">Subcontractors</a></li>
-          <li><a href="mailto:info@harpcoconstruction.com">Start a Project</a></li>
+          <li><a href="mailto:zach@bldtco.com">Start a Project</a></li>
+          <li><a href="https://nextdoor.com/page/bldt-contracting-austin-tx/" target="_blank" rel="noopener noreferrer">Reviews on Nextdoor</a></li>
         </ul>
         <br />
         <h4>Serving</h4>
         <ul>
-          <li><a href="#">California · Nevada · Arizona</a></li>
-          <li><a href="#">Utah · Wyoming · Idaho</a></li>
+          <li><a href="#">Austin &amp; Brenham, TX</a></li>
         </ul>
       </div>
     </div>
     <div class="footer-bottom">
-      <span class="footer-copy">&copy; 2024 Harpco Construction and Development Services. All Rights Reserved.</span>
+      <span class="footer-copy">&copy; 2026 BLDT Co. All Rights Reserved.</span>
       <div class="footer-social">
-        <a href="https://www.linkedin.com/company/harpco-construction" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+        <a href="https://www.instagram.com/bldtco/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-            <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+            <path d="M12 2.2c3.2 0 3.6 0 4.85.07 3.25.15 4.77 1.69 4.92 4.92.06 1.25.07 1.63.07 4.81 0 3.19-.01 3.56-.07 4.81-.15 3.23-1.66 4.77-4.92 4.92-1.25.06-1.62.07-4.85.07-3.2 0-3.58-.01-4.81-.07-3.26-.15-4.77-1.7-4.92-4.92-.06-1.25-.07-1.62-.07-4.81 0-3.18.02-3.56.07-4.81.15-3.23 1.66-4.77 4.92-4.92C8.42 2.2 8.8 2.2 12 2.2zm0 1.98c-3.14 0-3.5.01-4.73.07-2.19.1-3.21 1.14-3.31 3.31-.06 1.23-.07 1.59-.07 4.73s.01 3.5.07 4.73c.1 2.17 1.12 3.21 3.31 3.31 1.23.06 1.59.07 4.73.07s3.5-.01 4.73-.07c2.19-.1 3.21-1.14 3.31-3.31.06-1.23.07-1.59.07-4.73s-.01-3.5-.07-4.73c-.1-2.17-1.12-3.21-3.31-3.31-1.23-.06-1.59-.07-4.73-.07zm0 3.37a5.45 5.45 0 1 1 0 10.9 5.45 5.45 0 0 1 0-10.9zm0 8.99a3.54 3.54 0 1 0 0-7.08 3.54 3.54 0 0 0 0 7.08zm5.66-9.2a1.27 1.27 0 1 1-2.54 0 1.27 1.27 0 0 1 2.54 0z"/>
           </svg>
         </a>
       </div>
@@ -1161,7 +1072,7 @@
 
   <!-- ─── BUILT BY ──────────────────────────────────────────────────────────── -->
   <div class="built-by">
-    <a href="https://GreenerFlows.com?source=harpco" target="_blank" rel="noopener noreferrer">Built by GreenerFlows</a>
+    <a href="https://GreenerFlows.com?source=bldtco" target="_blank" rel="noopener noreferrer">Built by GreenerFlows</a>
   </div>
 
   <script>
@@ -1173,8 +1084,8 @@
     // Scroll: solidify nav background
     window.addEventListener('scroll', () => {
       nav.style.background = window.scrollY > 60
-        ? 'rgba(26, 30, 35, 0.99)'
-        : 'rgba(26, 30, 35, 0.96)';
+        ? 'rgba(10, 26, 48, 0.99)'
+        : 'rgba(10, 26, 48, 0.96)';
     });
 
     // Hamburger toggle
