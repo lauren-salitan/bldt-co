@@ -247,6 +247,27 @@
       background: var(--white);
     }
 
+    .services-inner {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 48px;
+      align-items: stretch;
+    }
+
+    .services-video {
+      border-radius: 8px;
+      overflow: hidden;
+      background: var(--dark);
+      min-height: 420px;
+    }
+
+    .services-video video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
     .section-label {
       font-size: 0.7rem;
       font-weight: 600;
@@ -374,6 +395,30 @@
     .project-card:hover video {
       transform: scale(1.03);
       filter: brightness(0.7);
+    }
+
+    .project-card .carousel {
+      position: relative;
+      width: 100%;
+      height: 540px;
+    }
+
+    .project-card .carousel img {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+      animation: carouselFade 9s infinite;
+    }
+
+    .project-card .carousel img:nth-child(1) { animation-delay: 0s; }
+    .project-card .carousel img:nth-child(2) { animation-delay: 3s; }
+    .project-card .carousel img:nth-child(3) { animation-delay: 6s; }
+
+    @keyframes carouselFade {
+      0%, 100% { opacity: 0; }
+      4%       { opacity: 1; }
+      29%      { opacity: 1; }
+      33%      { opacity: 0; }
     }
 
     .project-info {
@@ -765,6 +810,8 @@
       footer { padding: 48px 40px 0; }
 
       .services-grid { grid-template-columns: repeat(2, 1fr); }
+      .services-inner { grid-template-columns: 1fr; gap: 32px; }
+      .services-video { min-height: 320px; }
       .projects-grid { grid-template-columns: 1fr; }
       .projects-header { flex-direction: column; align-items: flex-start; gap: 16px; }
       .projects-header .section-title { margin-bottom: 0; }
@@ -811,6 +858,7 @@
       .service-card { padding: 28px 24px; }
 
       .project-card img, .project-card video { height: 340px; }
+      .project-card .carousel { height: 340px; }
 
       .why-text { padding: 24px 20px; }
 
@@ -863,8 +911,8 @@
 
   <!-- ─── HERO ─────────────────────────────────────────────────────────────── -->
   <section class="hero">
-    <video autoplay muted loop playsinline class="bg-media">
-      <source src="assets/video/brandominium.mp4" type="video/mp4" />
+    <video muted loop playsinline preload="none" data-lazy class="bg-media">
+      <source src="assets/video/barndominium.mp4" type="video/mp4" />
     </video>
     <div class="hero-overlay"></div>
     <div class="hero-content">
@@ -899,33 +947,42 @@
 
   <!-- ─── SERVICES ─────────────────────────────────────────────────────────── -->
   <section class="services" id="services">
-    <p class="section-label">What We Do</p>
-    <h2 class="section-title">Full-Spectrum Contracting Services</h2>
-    <div class="services-grid">
-      <div class="service-card">
-        <div class="service-name">01</div>
-        <div class="service-title">Custom Builds</div>
-        <p class="service-desc">From the ground up, we bring your vision to life with careful planning and hands-on craftsmanship at every stage of the build.</p>
+    <div class="services-inner">
+      <div class="services-main">
+        <p class="section-label">What We Do</p>
+        <h2 class="section-title">Full-Spectrum Contracting Services</h2>
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="service-name">01</div>
+            <div class="service-title">Custom Builds</div>
+            <p class="service-desc">From the ground up, we bring your vision to life with careful planning and hands-on craftsmanship at every stage of the build.</p>
+          </div>
+          <div class="service-card">
+            <div class="service-name">02</div>
+            <div class="service-title">Remodels &amp; Repairs</div>
+            <p class="service-desc">Kitchens, bathrooms, additions, and whole-home renovations, plus the quick fixes and maintenance that keep small issues from becoming big ones.</p>
+          </div>
+          <div class="service-card">
+            <div class="service-name">03</div>
+            <div class="service-title">Recreation</div>
+            <p class="service-desc">Skateparks, ramps, and custom recreation builds — we bring the same craftsmanship to the fun stuff.</p>
+          </div>
+          <div class="service-card">
+            <div class="service-name">04</div>
+            <div class="service-title">Residential Projects</div>
+            <p class="service-desc">We treat every home like our own, prioritizing quality workmanship and clear communication from start to finish.</p>
+          </div>
+          <div class="service-card">
+            <div class="service-name">05</div>
+            <div class="service-title">Commercial Projects</div>
+            <p class="service-desc">Straightforward project management and dependable trades keep your business running with minimal disruption.</p>
+          </div>
+        </div>
       </div>
-      <div class="service-card">
-        <div class="service-name">02</div>
-        <div class="service-title">Remodels &amp; Repairs</div>
-        <p class="service-desc">Kitchens, bathrooms, additions, and whole-home renovations, plus the quick fixes and maintenance that keep small issues from becoming big ones.</p>
-      </div>
-      <div class="service-card">
-        <div class="service-name">03</div>
-        <div class="service-title">Recreation</div>
-        <p class="service-desc">Skateparks, ramps, and custom recreation builds — we bring the same craftsmanship to the fun stuff.</p>
-      </div>
-      <div class="service-card">
-        <div class="service-name">04</div>
-        <div class="service-title">Residential Projects</div>
-        <p class="service-desc">We treat every home like our own, prioritizing quality workmanship and clear communication from start to finish.</p>
-      </div>
-      <div class="service-card">
-        <div class="service-name">05</div>
-        <div class="service-title">Commercial Projects</div>
-        <p class="service-desc">Straightforward project management and dependable trades keep your business running with minimal disruption.</p>
+      <div class="services-video">
+        <video muted loop playsinline preload="none" data-lazy>
+          <source src="assets/video/building_compilation.mp4" type="video/mp4" />
+        </video>
       </div>
     </div>
   </section>
@@ -947,15 +1004,19 @@
         </div>
       </div>
       <div class="project-card">
-        <img src="assets/images/deck3.jpeg" alt="Barndominium deck at dusk" />
+        <div class="carousel">
+          <img src="assets/images/house_before.jpeg" alt="Exterior remodel, before" />
+          <img src="assets/images/house_during.jpeg" alt="Exterior remodel, during construction" />
+          <img src="assets/images/house_after.jpeg" alt="Exterior remodel, after" />
+        </div>
         <div class="project-info">
-          <div class="project-type">Custom Build · Brenham, TX</div>
-          <div class="project-name">Barndominium Deck</div>
-          <div class="project-desc">Ground-up deck build finished with custom bench seating</div>
+          <div class="project-type">Exterior Remodel · Central Texas</div>
+          <div class="project-name">Full Exterior Remodel</div>
+          <div class="project-desc">Before, during, and after — new entry, lighting, and garage pergola</div>
         </div>
       </div>
       <div class="project-card">
-        <video autoplay muted loop playsinline>
+        <video muted loop playsinline preload="none" data-lazy>
           <source src="assets/video/skating.mp4" type="video/mp4" />
         </video>
         <div class="project-info">
@@ -1105,6 +1166,25 @@
         document.body.style.overflow = '';
       });
     });
+
+    // Lazy-load/play background videos only while they're on screen
+    const lazyVideos = document.querySelectorAll('video[data-lazy]');
+    if ('IntersectionObserver' in window) {
+      const videoObserver = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          const video = entry.target;
+          if (entry.isIntersecting) {
+            if (!video.src && !video.currentSrc) video.load();
+            video.play().catch(() => {});
+          } else {
+            video.pause();
+          }
+        });
+      }, { threshold: 0.25 });
+      lazyVideos.forEach((video) => videoObserver.observe(video));
+    } else {
+      lazyVideos.forEach((video) => video.play().catch(() => {}));
+    }
   </script>
 
 </body>
